@@ -12,6 +12,10 @@ title: 支援與常見問題 — 時來－紫微
 
 ## 常見問題
 
+### 第一次讀命盤，要從哪裡開始？
+
+先在命盤裡找出命宮與身宮，再對照命宮裡的星曜。未來實驗室的[十二宮命盤畫面與課程預覽](https://mm7382.github.io/pec-ai-agent-training/ziwei-app.html?lang=zh-Hant)可以先看實際畫面，再決定要從哪一堂開始。[View the chart preview in English](https://mm7382.github.io/pec-ai-agent-training/ziwei-app.html?lang=en)。
+
 ### 計算結果代表什麼意思？
 
 時來－紫微依照傳統曆法規則，提供各時辰的民俗參考建議。這些規則正在研究校驗階段，**不構成任何保證或預測**。
